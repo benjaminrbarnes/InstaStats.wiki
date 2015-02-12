@@ -1,0 +1,1 @@
+* Currently bug for accounts with low number of likes. Most likely has to do with the loops that do that math to calculate these likes. 
